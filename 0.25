@@ -1,0 +1,13 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple
+Requirement already satisfied: huggingface-hub in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (0.17.3)
+Requirement already satisfied: filelock in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (3.13.1)
+Requirement already satisfied: fsspec in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (2025.9.0)
+Requirement already satisfied: requests in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (2.31.0)
+Requirement already satisfied: tqdm>=4.42.1 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (4.66.1)
+Requirement already satisfied: pyyaml>=5.1 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (6.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (4.15.0)
+Requirement already satisfied: packaging>=20.9 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from huggingface-hub) (23.2)
+Requirement already satisfied: charset-normalizer<4,>=2 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from requests->huggingface-hub) (2.0.4)
+Requirement already satisfied: idna<4,>=2.5 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from requests->huggingface-hub) (3.4)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from requests->huggingface-hub) (1.26.18)
+Requirement already satisfied: certifi>=2017.4.17 in /home/why/anaconda3/envs/sugar/lib/python3.9/site-packages (from requests->huggingface-hub) (2023.11.17)
