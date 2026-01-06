@@ -12,7 +12,7 @@ model_name = ['BiRefNet', 'BiRefNet_HR', 'BiRefNet_HR-matting'][0]
 # birefnet = AutoModelForImageSegmentation.from_pretrained('./ckpt/{}'.format(model_name), trust_remote_code=True)
 
 # Option-2: loading weights with BiReNet codes:
-birefnet = BiRefNet.from_pretrained('/media/why/新加卷/xsf/BiRefNet/ckpt/BiRefNet')
+birefnet = BiRefNet.from_pretrained('./ckpts/BiRefNet')
 
 # # Option-3: Loading model and weights from local disk:
 # from utils import check_state_dict
@@ -45,6 +45,7 @@ from image_proc import refine_foreground
 
 def main(src_dir, dst_dir):
     image_paths = glob(os.path.join(src_dir, '*'))
+    image_paths = [path for path in image_paths if path.endswith(('.png', '.jpg', '.jpeg'))]
     os.makedirs(dst_dir, exist_ok=True)
     for image_path in image_paths:
         print('Processing {} ...'.format(image_path))
